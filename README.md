@@ -15,7 +15,7 @@
 
 리트코드 Daily Problem - [노션 링크](https://dodobest.notion.site/Leetcode-19d27309f3b78056a0b2dba3d9800796)
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/DoTheBestMayb?theme=light&font=Marcellus%20SC&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/DoTheBestMayb?theme=light&font=Marcellus&ext=heatmap)
 
 <!--
 **DoTheBestMayB/DoTheBestMayB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
