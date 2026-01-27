@@ -8,8 +8,6 @@
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/> 
 <!-- <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> -->
 
-<br/>
-
 ## 🚀 Key Projects
 **최신 기술 스택(Compose Multiplatform)을 활용한 크로스 플랫폼 프로젝트입니다.**
 
@@ -17,7 +15,6 @@
 |:---:|:---:|:---|
 | [**PickPickMovie**](https://github.com/PickPickMovie) | 2025.04 ~ | • **Android, iOS, Web(wasm)** <br/>• 영화 예매 요청 및 예매 완료 알림 서비스|
 | [**DoDoTalk**](https://github.com/DoDoTalk) | 2025.10 ~ | • **Android, iOS, Desktop** <br/>• Kotlin SpringBoot 백엔드 구현 및 연동<br/>• 실시간 통신 및 멀티플랫폼 UI 상태 관리 |
-<br/>
 
 ## 📱 Projects Experience
 
@@ -33,7 +30,6 @@
 * **[업자 게시물 필터링 확장프로그램](https://github.com/DoTheBestMayB/RabbitCountry)** (2021.01 ~ 2021.12)
     * `JavaScript` (Chrome Extension)
 
-<br/>
 
 ## 📚 Education & Certification
 * **[학습 테스트로 배우는 Compose 3기](https://edu.nextstep.camp/c/7OfwiPCo)** (2025.02 ~ 2025.03)
@@ -43,8 +39,6 @@
     * 멤버십 수료 (2022.08 ~ 2022.12)
     * 챌린지 수료 (2022.07 ~ 2022.08)
 * **[안드로이드 아키텍처 with TDD 2기](https://edu.nextstep.camp/c/QT9zj8KN)** (2022.01 ~ 2022.03)
-
-<br/>
 
 ## 🧩 Problem Solving
 **꾸준한 문제 풀이를 통해 사고의 과정을 기록합니다.**
