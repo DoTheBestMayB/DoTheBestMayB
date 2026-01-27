@@ -9,7 +9,7 @@
 <!-- <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> -->
 
 ## 🚀 Key Projects
-**최신 기술 스택(Compose Multiplatform)을 활용한 크로스 플랫폼 프로젝트입니다.**
+**Compose Multiplatform을 활용한 크로스 플랫폼 프로젝트입니다.**
 
 | 프로젝트 명 | 기간 | 주요 기술 및 설명 |
 |:---:|:---:|:---|
