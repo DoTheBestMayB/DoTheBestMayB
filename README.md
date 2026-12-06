@@ -4,7 +4,7 @@
 
 
 ## 📱 Projects Experience
-* **[채팅 서비스](https://github.com/DoDoTalk)** (2025.10 ~ )
+* **[채팅 서비스](https://github.com/DoDoTalk)** (2025.10 ~ 2026.06)
     * `Compose Multiplatform(Android, iOS, Desktop)` `Jetpack Compose`
     * Kotlin SpringBoot 백엔드 구현 및 연동
 * **[집밥 모집 서비스 리팩터링](https://github.com/DoTheBestMayB/Zipbab)** (2024.07 ~ 2025.03)
